@@ -1,0 +1,7 @@
+.env
+*.json
+!beispiele/*.json
+.venv/
+__pycache__/
+berichte/
+.DS_Store
